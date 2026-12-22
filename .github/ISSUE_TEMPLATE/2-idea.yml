@@ -1,0 +1,19 @@
+name: Suggest an idea or a better translation / 建议或译文改进
+description: New features, wording, translation fixes / 新功能、文案、译文
+labels: [enhancement]
+body:
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Extension / 扩展
+      options:
+        - Total Playtime for Steam / 游戏总时长 for Steam
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your suggestion / 你的建议
+      description: For translations, include the language, the current text and your version. / 译文请写明语言、现在的文字和建议的文字。
+    validations:
+      required: true

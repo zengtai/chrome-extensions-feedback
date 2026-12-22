@@ -1,0 +1,50 @@
+name: Report a problem / 反馈问题
+description: Something is wrong or not working / 出错或不能正常使用
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues are public. Please leave out passwords, account names, Steam IDs and email addresses.
+        Issue 是公开的，请不要写密码、账号名、Steam ID 或邮箱。
+  - type: dropdown
+    id: extension
+    attributes:
+      label: Extension / 扩展
+      options:
+        - Total Playtime for Steam / 游戏总时长 for Steam
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / 发生了什么？
+      description: Include the exact message shown, and what you expected. / 请写出看到的提示原文，以及你认为应该怎样。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can it be reproduced? / 怎样重现？
+      placeholder: |
+        1.
+        2.
+  - type: input
+    id: extension-version
+    attributes:
+      label: Extension version / 扩展版本
+      description: See chrome://extensions → Details / 在 chrome://extensions 的“详情”里查看
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser, version and system / 浏览器、版本和系统
+      description: See chrome://version / 在 chrome://version 查看
+      placeholder: Chrome 143, Windows 11
+  - type: input
+    id: language
+    attributes:
+      label: Browser language / 浏览器语言
+      placeholder: English / 简体中文
