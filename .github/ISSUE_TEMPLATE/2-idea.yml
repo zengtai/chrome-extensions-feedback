@@ -8,6 +8,7 @@ body:
       label: Extension / 扩展
       options:
         - Total Playtime for Steam / 游戏总时长 for Steam
+        - Typing Voice & Vocab / 打字朗读 & 生词本
     validations:
       required: true
   - type: textarea

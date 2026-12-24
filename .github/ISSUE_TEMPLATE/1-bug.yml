@@ -5,14 +5,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Issues are public. Please leave out passwords, account names, Steam IDs and email addresses.
-        Issue 是公开的，请不要写密码、账号名、Steam ID 或邮箱。
+        Issues are public. Please leave out passwords, sync tokens, account names, Steam IDs and email addresses.
+        Issue 是公开的，请不要写密码、同步令牌、账号名、Steam ID 或邮箱。
   - type: dropdown
     id: extension
     attributes:
       label: Extension / 扩展
       options:
         - Total Playtime for Steam / 游戏总时长 for Steam
+        - Typing Voice & Vocab / 打字朗读 & 生词本
     validations:
       required: true
   - type: textarea
